@@ -24,7 +24,7 @@ const main = () => {
     writeData();
     //f1();
     setTimeout(f2, 0);
-    //setInterval(f2,1000);
+    //settInterval(f2,1000);
     setImmediate(f3);
     process.nextTick(f1);
     console.log("end");
@@ -32,7 +32,8 @@ const main = () => {
         console.log("I am promise1");
     });
     new Promise((resolve, reject) => {
-        console.log("I am promise2");
+        console.log("I am promise22");
     });
 };
 main();
+// Ankur Mishra

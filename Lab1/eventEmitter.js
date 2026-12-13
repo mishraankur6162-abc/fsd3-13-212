@@ -12,4 +12,4 @@ task.on("greet", sayHi);
 
 task.emit("greet", "Adarsh Singh");
 task.emit("greet", "Ankur Mishra");
-task.emit("greet", "Kushagra Jaiswal");
+task.emit("greet", "Kushagrra Jaiswal");

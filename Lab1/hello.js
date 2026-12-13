@@ -11,6 +11,6 @@ function sum(a, b) {
 
 
 
-sayHello('Adarsh Singh');
+sayHello('Ankur  Mishra');
 sayHi('Adarsh Singh');
 console.log("Sum of 5 and 10 is: " + sum(5, 10));
